@@ -29,9 +29,6 @@ You can choose how you want it judged (Savage Roast, ATS Score, or Full Professi
 
 ## 📱 Screenshots
 
-No screenshots are committed yet. If you want to add them, place images under `assets/screenshots/` and reference them here.
-
----
 
 ## Tech Stack
 
